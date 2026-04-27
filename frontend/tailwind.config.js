@@ -18,11 +18,11 @@ export default {
       },
     },
     extend: {
-      // Typography - Pixel-perfect monospace for terminal aesthetic
+      // Typography - System native fonts
       fontFamily: {
-        mono: ['"ArkPixel"', '"CJK Fallback"', '"Noto Sans SC"', '"PingFang SC"', '"Microsoft YaHei"', '"JetBrains Mono"', '"Roboto Mono"', '"Courier New"', 'monospace'],
-        sans: ['"Inter"', '"Noto Sans SC"', '"PingFang SC"', '"Microsoft YaHei"', 'system-ui', 'sans-serif'],
-        display: ['"Orbitron"', '"Rajdhani"', 'sans-serif'],
+        mono: ['"SF Mono"', '"Cascadia Code"', '"Consolas"', '"Noto Sans Mono CJK SC"', 'monospace'],
+        sans: ['-apple-system', '"BlinkMacSystemFont"', '"Segoe UI"', '"Noto Sans SC"', '"PingFang SC"', '"Microsoft YaHei"', 'sans-serif'],
+        display: ['-apple-system', '"BlinkMacSystemFont"', '"Segoe UI"', 'sans-serif'],
       },
       fontSize: {
         'xs': ['0.8125rem', { lineHeight: '1.125rem', letterSpacing: '0.01em' }],  // 13px

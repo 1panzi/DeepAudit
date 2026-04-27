@@ -2,23 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@font-face {
-  font-family: 'ArkPixel';
-  src: url('/fonts/ark-pixel-12px-monospaced-zh_cn.ttf.woff2') format('woff2');
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-/* CJK fallback font with consistent weight */
-@font-face {
-  font-family: 'CJK Fallback';
-  src: local('PingFang SC'), local('Microsoft YaHei'), local('Noto Sans SC'), local('Hiragino Sans GB');
-  font-weight: 100 900;
-  font-style: normal;
-  unicode-range: U+4E00-9FFF, U+3400-4DBF, U+F900-FAFF, U+FE30-FE4F;
-}
-
 /*
   DeepAudit Design System v3.1
   Theme System with CSS Variables
@@ -41,7 +24,7 @@
     --secondary-foreground: 222 47% 11%;
     --success: 142 71% 45%;
     --success-foreground: 210 40% 98%;
-    --muted: 215.4 16.3% 46.9%;
+    --muted: 210 40% 92%;
     --muted-foreground: 215.4 16.3% 46.9%;
     --accent: 217 91% 60%;
     --accent-foreground: 210 40% 98%;
@@ -67,12 +50,12 @@
 
     /* Theme-specific colors for utilities - 高对比度深色字体 */
     --cyber-bg: #F7F9FB;
-    --cyber-bg-elevated: #ffffff;
+    --cyber-bg-elevated: #EDF2F7;
     --cyber-border: #E3E8EF;
     --cyber-border-accent: rgba(74, 144, 226, 0.4);
     --cyber-text: #1C2B3A;
     --cyber-text-muted: #64748B;
-    --cyber-hover-bg: #EDF2F7;
+    --cyber-hover-bg: #E2E8F0;
   }
 
   /* ====== Dark Mode ====== */
@@ -114,12 +97,12 @@
 
     /* Theme-specific colors for utilities - 纯黑背景 + 高对比度浅色字体 */
     --cyber-bg: #0F1419;
-    --cyber-bg-elevated: #1A1F2E;
+    --cyber-bg-elevated: #1E2936;
     --cyber-border: #2D3748;
     --cyber-border-accent: rgba(74, 144, 226, 0.6);
     --cyber-text: #F7FAFC;
     --cyber-text-muted: #A0AEC0;
-    --cyber-hover-bg: #252D3D;
+    --cyber-hover-bg: #2A3441;
   }
 
   * {
@@ -185,7 +168,7 @@
   }
 
   a {
-    color: hsl(var(--secondary));
+    color: hsl(var(--foreground));
     transition: all 0.15s ease;
   }
 
@@ -441,8 +424,12 @@
 
   .cyber-badge-info {
     background: rgba(14, 165, 233, 0.15);
-    color: hsl(var(--secondary));
+    color: #0284c7;
     border-color: rgba(14, 165, 233, 0.4);
+  }
+
+  .dark .cyber-badge-info {
+    color: #38bdf8;
   }
 
   .cyber-badge-muted {
