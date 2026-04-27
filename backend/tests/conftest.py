@@ -37,6 +37,6 @@ def reset_agent_config():
 @pytest.fixture
 def temp_dir():
     """Provide a clean temporary directory (cleaned up after test)."""
-    d = tempfile.mkdtemp(prefix="deepaudit_test_")
+    d = tempfile.mkdtemp(prefix="nineaudit_test_")
     yield d
     shutil.rmtree(d, ignore_errors=True)
