@@ -133,8 +133,8 @@ export default function Sidebar({ collapsed, setCollapsed }: SidebarProps) {
                                     }}
                                 >
                                     <img
-                                        src="/logo_deepaudit.png"
-                                        alt="DeepAudit"
+                                        src="/logo_nineaudit.png"
+                                        alt="NineAudit"
                                         className="w-6 h-6 object-contain transition-transform duration-300 group-hover:scale-110"
                                     />
                                 </div>
@@ -148,7 +148,7 @@ export default function Sidebar({ collapsed, setCollapsed }: SidebarProps) {
                                     className="text-xl font-bold tracking-wider font-mono leading-tight"
                                     style={{ textShadow: '0 0 25px rgba(255,107,44,0.4)' }}
                                 >
-                                    <span className="text-primary">DEEP</span>
+                                    <span className="text-primary">NINE</span>
                                     <span style={{ color: 'var(--cyber-text)' }}>AUDIT</span>
                                 </div>
                             </div>
@@ -278,7 +278,7 @@ export default function Sidebar({ collapsed, setCollapsed }: SidebarProps) {
                         {/* GitHub & Status Row */}
                         <div className={`flex items-center ${collapsed ? 'flex-col gap-2' : 'justify-between'} px-3 py-2`}>
                             <a
-                                href="https://github.com/lintsinghua/DeepAudit"
+                                href="https://github.com/lintsinghua/NineAudit"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="flex items-center gap-2 transition-all duration-300 group"
