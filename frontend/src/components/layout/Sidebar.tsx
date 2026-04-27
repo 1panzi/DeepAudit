@@ -276,7 +276,7 @@ export default function Sidebar({ collapsed, setCollapsed }: SidebarProps) {
                         </Link>
 
                         {/* GitHub & Status Row */}
-                        <div className={`flex items-center ${collapsed ? 'flex-col gap-2' : 'justify-between'} px-3 py-2`}>
+                        {/* <div className={`flex items-center ${collapsed ? 'flex-col gap-2' : 'justify-between'} px-3 py-2`}>
                             <a
                                 href="https://github.com/lintsinghua/NineAudit"
                                 target="_blank"
@@ -313,7 +313,7 @@ export default function Sidebar({ collapsed, setCollapsed }: SidebarProps) {
                                     <div className="absolute inset-0 w-2 h-2 rounded-full bg-emerald-400 animate-ping opacity-50" />
                                 </div>
                             )}
-                        </div>
+                        </div> */}
                     </div>
                 </div>
             </aside>
