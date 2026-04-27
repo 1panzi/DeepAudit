@@ -29,97 +29,97 @@
 @layer base {
   /* ====== Light Mode ====== */
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 5%;
-    --card: 210 40% 98%;
-    --card-foreground: 0 0% 5%;
+    --background: 210 20% 98%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 5%;
-    --primary: 21 90% 48%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 199 89% 48%;
-    --secondary-foreground: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
     --success: 142 71% 45%;
-    --success-foreground: 0 0% 100%;
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 35% 18%;
-    --accent: 262 83% 58%;
-    --accent-foreground: 0 0% 100%;
-    --destructive: 0 72% 51%;
-    --destructive-foreground: 0 0% 100%;
-    --warning: 32 95% 44%;
-    --warning-foreground: 0 0% 100%;
-    --border: 214 32% 70%;
-    --input: 214 32% 88%;
-    --ring: 21 90% 48%;
+    --success-foreground: 210 40% 98%;
+    --muted: 215.4 16.3% 46.9%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 217 91% 60%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 222 47% 11%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 217 91% 60%;
     --radius: 4px;
 
     /* Light mode specific */
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
     --shadow-md: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
     --shadow-lg: 0 4px 6px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.05);
-    --shadow-focus: 0 0 0 3px rgba(234, 88, 12, 0.25);
-    --glow-primary: 0 2px 8px rgba(234, 88, 12, 0.15);
+    --shadow-focus: 0 0 0 3px rgba(74, 144, 226, 0.25);
+    --glow-primary: 0 2px 8px rgba(74, 144, 226, 0.15);
     --glow-success: 0 2px 8px rgba(22, 163, 74, 0.15);
-    --glow-accent: 0 2px 8px rgba(124, 58, 237, 0.15);
+    --glow-accent: 0 2px 8px rgba(74, 144, 226, 0.15);
     --glow-cyan: 0 2px 8px rgba(2, 132, 199, 0.15);
     --glow-red: 0 2px 8px rgba(220, 38, 38, 0.15);
 
     /* Theme-specific colors for utilities - 高对比度深色字体 */
-    --cyber-bg: #ffffff;
-    --cyber-bg-elevated: #f8fafc;
-    --cyber-border: #94a3b8;
-    --cyber-border-accent: rgba(234, 88, 12, 0.4);
-    --cyber-text: #0a0a0a;
-    --cyber-text-muted: #334155;
-    --cyber-hover-bg: #f1f5f9;
+    --cyber-bg: #F7F9FB;
+    --cyber-bg-elevated: #ffffff;
+    --cyber-border: #E3E8EF;
+    --cyber-border-accent: rgba(74, 144, 226, 0.4);
+    --cyber-text: #1C2B3A;
+    --cyber-text-muted: #64748B;
+    --cyber-hover-bg: #EDF2F7;
   }
 
   /* ====== Dark Mode ====== */
   .dark {
-    --background: 0 0% 0%;
-    --foreground: 0 0% 98%;
-    --card: 0 0% 3%;
-    --card-foreground: 0 0% 98%;
-    --popover: 0 0% 2%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 18 97% 59%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 199 89% 48%;
-    --secondary-foreground: 0 0% 100%;
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 222 47% 11%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
     --success: 142 71% 45%;
-    --success-foreground: 0 0% 100%;
-    --muted: 0 0% 12%;
-    --muted-foreground: 0 0% 78%;
-    --accent: 270 76% 66%;
-    --accent-foreground: 0 0% 100%;
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 100%;
+    --success-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217 91% 60%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
     --warning: 38 92% 50%;
-    --warning-foreground: 0 0% 10%;
-    --border: 0 0% 24%;
-    --input: 0 0% 10%;
-    --ring: 18 97% 59%;
+    --warning-foreground: 222 47% 11%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 217 91% 60%;
 
     /* Dark mode specific */
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.6);
     --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
     --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.6);
-    --shadow-focus: 0 0 0 2px rgba(255, 107, 44, 0.4);
-    --glow-primary: 0 0 20px rgba(255, 107, 44, 0.25), 0 0 40px rgba(255, 107, 44, 0.1);
+    --shadow-focus: 0 0 0 2px rgba(74, 144, 226, 0.4);
+    --glow-primary: 0 0 20px rgba(74, 144, 226, 0.25), 0 0 40px rgba(74, 144, 226, 0.1);
     --glow-success: 0 0 20px rgba(34, 197, 94, 0.25), 0 0 40px rgba(34, 197, 94, 0.1);
-    --glow-accent: 0 0 20px rgba(168, 85, 247, 0.25), 0 0 40px rgba(168, 85, 247, 0.1);
+    --glow-accent: 0 0 20px rgba(74, 144, 226, 0.25), 0 0 40px rgba(74, 144, 226, 0.1);
     --glow-cyan: 0 0 20px rgba(14, 165, 233, 0.25), 0 0 40px rgba(14, 165, 233, 0.1);
     --glow-red: 0 0 20px rgba(239, 68, 68, 0.25), 0 0 40px rgba(239, 68, 68, 0.1);
 
     /* Theme-specific colors for utilities - 纯黑背景 + 高对比度浅色字体 */
-    --cyber-bg: #000000;
-    --cyber-bg-elevated: #0a0a0a;
-    --cyber-border: #3d3d3d;
-    --cyber-border-accent: rgba(255, 107, 44, 0.6);
-    --cyber-text: #fafafa;
-    --cyber-text-muted: #b8b8b8;
-    --cyber-hover-bg: #1a1a1a;
+    --cyber-bg: #0F1419;
+    --cyber-bg-elevated: #1A1F2E;
+    --cyber-border: #2D3748;
+    --cyber-border-accent: rgba(74, 144, 226, 0.6);
+    --cyber-text: #F7FAFC;
+    --cyber-text-muted: #A0AEC0;
+    --cyber-hover-bg: #252D3D;
   }
 
   * {
@@ -331,15 +331,15 @@
   }
 
   .cyber-btn-primary {
-    background: linear-gradient(180deg, #ff6a2c 0%, #e55a1c 100%);
-    border-color: rgba(255, 106, 44, 0.5);
+    background: linear-gradient(180deg, #4A90E2 0%, #357ABD 100%);
+    border-color: rgba(74, 144, 226, 0.5);
     color: white;
-    box-shadow: 0 0 20px rgba(255, 107, 44, 0.2), inset 0 1px 0 rgba(255,255,255,0.1);
+    box-shadow: 0 0 20px rgba(74, 144, 226, 0.2), inset 0 1px 0 rgba(255,255,255,0.1);
   }
 
   .cyber-btn-primary:hover:not(:disabled) {
-    background: linear-gradient(180deg, #ff7a3c 0%, #f56a2c 100%);
-    box-shadow: 0 0 30px rgba(255, 107, 44, 0.35), inset 0 1px 0 rgba(255,255,255,0.15);
+    background: linear-gradient(180deg, #5BA3F5 0%, #4A90E2 100%);
+    box-shadow: 0 0 30px rgba(74, 144, 226, 0.35), inset 0 1px 0 rgba(255,255,255,0.15);
   }
 
   .cyber-btn-success {
@@ -416,9 +416,9 @@
   }
 
   .cyber-badge-primary {
-    background: rgba(255, 107, 44, 0.15);
+    background: rgba(74, 144, 226, 0.15);
     color: hsl(var(--primary));
-    border-color: rgba(255, 107, 44, 0.4);
+    border-color: rgba(74, 144, 226, 0.4);
   }
 
   .cyber-badge-success {
@@ -735,8 +735,8 @@
     width: 0.5rem;
     height: 0.5rem;
     border-radius: 9999px;
-    background: linear-gradient(135deg, #ff6a2c 0%, #e55a1c 100%);
-    box-shadow: 0 0 10px rgba(255, 107, 44, 0.4);
+    background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+    box-shadow: 0 0 10px rgba(74, 144, 226, 0.4);
     animation: bounce 1s ease-in-out infinite;
   }
 
@@ -798,13 +798,13 @@
   }
 
   @keyframes glow-pulse {
-    0%, 100% { box-shadow: 0 0 20px rgba(255, 107, 44, 0.2); }
-    50% { box-shadow: 0 0 30px rgba(255, 107, 44, 0.4); }
+    0%, 100% { box-shadow: 0 0 20px rgba(74, 144, 226, 0.2); }
+    50% { box-shadow: 0 0 30px rgba(74, 144, 226, 0.4); }
   }
 
   @keyframes border-glow {
-    0%, 100% { border-color: rgba(255, 107, 44, 0.3); }
-    50% { border-color: rgba(255, 107, 44, 0.6); }
+    0%, 100% { border-color: rgba(74, 144, 226, 0.3); }
+    50% { border-color: rgba(74, 144, 226, 0.6); }
   }
 
   .animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
@@ -975,7 +975,7 @@
 
   /* Text glow effects */
   .text-glow-primary {
-    text-shadow: 0 0 10px rgba(255, 107, 44, 0.5), 0 0 20px rgba(255, 107, 44, 0.3);
+    text-shadow: 0 0 10px rgba(74, 144, 226, 0.5), 0 0 20px rgba(74, 144, 226, 0.3);
   }
 
   .text-glow-success {
@@ -1009,7 +1009,7 @@
     inset: 0;
     border-radius: inherit;
     padding: 1px;
-    background: linear-gradient(135deg, rgba(255, 107, 44, 0.5), transparent, rgba(255, 107, 44, 0.5));
+    background: linear-gradient(135deg, rgba(74, 144, 226, 0.5), transparent, rgba(74, 144, 226, 0.5));
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
