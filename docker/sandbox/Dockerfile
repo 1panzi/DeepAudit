@@ -1,4 +1,4 @@
-# DeepAudit Agent Sandbox
+# NineAudit Agent Sandbox
 # 安全沙箱环境用于漏洞验证和 PoC 执行
 # 集成各类安全扫描工具 (Semgrep, Bandit, Gitleaks, etc.)
 

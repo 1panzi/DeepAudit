@@ -1,23 +1,23 @@
-# DeepAudit - Your AI Security Audit Team, Making Vulnerability Discovery Accessible
+# NineAudit - Your AI Security Audit Team, Making Vulnerability Discovery Accessible
 
 <div style="width: 100%; max-width: 600px; margin: 0 auto;">
-  <img src="frontend/public/images/logo.png" alt="DeepAudit Logo" style="width: 100%; height: auto; display: block; margin: 0 auto;">
+  <img src="frontend/public/images/logo.png" alt="NineAudit Logo" style="width: 100%; height: auto; display: block; margin: 0 auto;">
 </div>
 
 <div align="center">
 
-[![Version](https://img.shields.io/badge/version-3.0.4-blue.svg)](https://github.com/lintsinghua/DeepAudit/releases)
+[![Version](https://img.shields.io/badge/version-3.0.4-blue.svg)](https://github.com/lintsinghua/NineAudit/releases)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![React](https://img.shields.io/badge/React-18-61dafb.svg)](https://reactjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178c6.svg)](https://www.typescriptlang.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688.svg)](https://fastapi.tiangolo.com/)
 [![Python](https://img.shields.io/badge/Python-3.11+-3776ab.svg)](https://www.python.org/)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/lintsinghua/DeepAudit)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/lintsinghua/NineAudit)
 
-[![Stars](https://img.shields.io/github/stars/lintsinghua/DeepAudit?style=social)](https://github.com/lintsinghua/DeepAudit/stargazers)
-[![Forks](https://img.shields.io/github/forks/lintsinghua/DeepAudit?style=social)](https://github.com/lintsinghua/DeepAudit/network/members)
+[![Stars](https://img.shields.io/github/stars/lintsinghua/NineAudit?style=social)](https://github.com/lintsinghua/NineAudit/stargazers)
+[![Forks](https://img.shields.io/github/forks/lintsinghua/NineAudit?style=social)](https://github.com/lintsinghua/NineAudit/network/members)
 
-<a href="https://trendshift.io/repositories/15634" target="_blank"><img src="https://trendshift.io/api/badge/repositories/15634" alt="lintsinghua%2FDeepAudit | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/15634" target="_blank"><img src="https://trendshift.io/api/badge/repositories/15634" alt="lintsinghua%2FNineAudit | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 <p align="center">
   <a href="README.md">简体中文</a> | <strong>English</strong>
@@ -26,7 +26,7 @@
 </div>
 
 <div align="center">
-  <img src="frontend/public/DeepAudit.gif" alt="DeepAudit Demo" width="90%">
+  <img src="frontend/public/NineAudit.gif" alt="NineAudit Demo" width="90%">
 </div>
 
 ---
@@ -88,14 +88,14 @@
 
 <div align="center">
 
-### **DeepAudit has successfully discovered and obtained 49 CVE IDs and 6 GHSA security advisories**
+### **NineAudit has successfully discovered and obtained 49 CVE IDs and 6 GHSA security advisories**
 ### **Across 17 well-known open-source projects**
 
 </div>
 
 #### OpenClaw vulnerability research results
 
-The internal preview version of DeepAudit performed a deep security audit on the [OpenClaw](https://github.com/openclaw/openclaw) project and has so far discovered **6 security vulnerabilities**, all of which were officially confirmed and published as security advisories (GHSA). The issues cover command injection, signature verification bypass, remote code execution, credential exposure, resource exhaustion, and information disclosure, including multiple high-severity findings. More vulnerabilities are still being researched.
+The internal preview version of NineAudit performed a deep security audit on the [OpenClaw](https://github.com/openclaw/openclaw) project and has so far discovered **6 security vulnerabilities**, all of which were officially confirmed and published as security advisories (GHSA). The issues cover command injection, signature verification bypass, remote code execution, credential exposure, resource exhaustion, and information disclosure, including multiple high-severity findings. More vulnerabilities are still being researched.
 
 | GHSA ID | Project | Popularity | Vulnerability Type | Severity |
 |:---|:---|:---:|:---|:----:|
@@ -160,30 +160,30 @@ The internal preview version of DeepAudit performed a deep security audit on the
 
 [View the full CVE list](CVEList.md)
 
-> The vulnerabilities above were discovered with DeepAudit by DeepAudit team members [@lintsinghua](https://github.com/lintsinghua) and [@ez-lbz](https://github.com/ez-lbz).
+> The vulnerabilities above were discovered with NineAudit by NineAudit team members [@lintsinghua](https://github.com/lintsinghua) and [@ez-lbz](https://github.com/ez-lbz).
 
-> If you discover vulnerabilities using DeepAudit, you are welcome to leave feedback in [Issues](https://github.com/lintsinghua/DeepAudit/issues/135). Your contributions will greatly enrich this vulnerability list.
+> If you discover vulnerabilities using NineAudit, you are welcome to leave feedback in [Issues](https://github.com/lintsinghua/NineAudit/issues/135). Your contributions will greatly enrich this vulnerability list.
 
 ---
 
 ## Overview
 
-**DeepAudit** is a next-generation code security auditing platform built on a **Multi-Agent collaborative architecture**. It is not just a static scanner. Instead, it simulates the reasoning model of security experts through autonomous collaboration among multiple intelligent agents (**Orchestrator**, **Recon**, **Analysis**, **Verification**) to achieve deep code understanding, vulnerability discovery, and **automated sandboxed PoC verification**.
+**NineAudit** is a next-generation code security auditing platform built on a **Multi-Agent collaborative architecture**. It is not just a static scanner. Instead, it simulates the reasoning model of security experts through autonomous collaboration among multiple intelligent agents (**Orchestrator**, **Recon**, **Analysis**, **Verification**) to achieve deep code understanding, vulnerability discovery, and **automated sandboxed PoC verification**.
 
 We are committed to solving three major pain points of traditional SAST tools:
 - **High false-positive rates**: lack of semantic understanding leads to large amounts of noisy findings and wasted review effort
 - **Business-logic blind spots**: inability to understand cross-file calls and complex logic flows
 - **Lack of verification**: no way to determine whether a vulnerability is actually exploitable
 
-Users only need to import a project, and DeepAudit automatically starts the workflow: identify the technology stack, analyze potential risks, generate exploit scripts, verify them in a sandbox, and then produce a professional audit report.
+Users only need to import a project, and NineAudit automatically starts the workflow: identify the technology stack, analyze potential risks, generate exploit scripts, verify them in a sandbox, and then produce a professional audit report.
 
 > **Core philosophy**: Let AI attack like a hacker and defend like an expert.
 
-## Why Choose DeepAudit?
+## Why Choose NineAudit?
 
 <div align="center">
 
-| Traditional Audit Pain Points | DeepAudit Solutions |
+| Traditional Audit Pain Points | NineAudit Solutions |
 | :--- | :--- |
 | **Low manual audit efficiency**<br>Cannot keep up with CI/CD iteration speed and slows down releases | **Multi-Agent autonomous auditing**<br>AI automatically orchestrates auditing strategies and runs them around the clock |
 | **Too many false positives**<br>Lack of semantic understanding means a lot of time is wasted cleaning noisy findings | **RAG knowledge enhancement**<br>Combines code semantics with project context to significantly reduce false positives |
@@ -198,10 +198,10 @@ Users only need to import a project, and DeepAudit automatically starts the work
 
 ### Architecture Diagram
 
-DeepAudit uses a microservice architecture driven by a Multi-Agent engine at its core.
+NineAudit uses a microservice architecture driven by a Multi-Agent engine at its core.
 
 <div align="center">
-<img src="frontend/public/images/README-show/架构图.png" alt="DeepAudit Architecture Diagram" width="90%">
+<img src="frontend/public/images/README-show/架构图.png" alt="NineAudit Architecture Diagram" width="90%">
 </div>
 
 ### Audit Workflow
@@ -217,7 +217,7 @@ DeepAudit uses a microservice architecture driven by a Multi-Agent engine at its
 ### Project Structure
 
 ```text
-DeepAudit/
+NineAudit/
 ├── backend/                        # Python FastAPI backend
 │   ├── app/
 │   │   ├── agents/                 # Multi-Agent core logic
@@ -249,7 +249,7 @@ DeepAudit/
 Use the prebuilt Docker images. You do not need to clone the repository:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/lintsinghua/DeepAudit/v3.0.0/docker-compose.prod.yml | docker compose -f - up -d
+curl -fsSL https://raw.githubusercontent.com/lintsinghua/NineAudit/v3.0.0/docker-compose.prod.yml | docker compose -f - up -d
 ```
 
 ## China-Accelerated Deployment
@@ -258,7 +258,7 @@ Use the Nanjing University mirror site to accelerate pulling Docker images by re
 
 ```bash
 # China-accelerated version using the Nanjing University GHCR mirror
-curl -fsSL https://raw.githubusercontent.com/lintsinghua/DeepAudit/v3.0.0/docker-compose.prod.cn.yml | docker compose -f - up -d
+curl -fsSL https://raw.githubusercontent.com/lintsinghua/NineAudit/v3.0.0/docker-compose.prod.cn.yml | docker compose -f - up -d
 ```
 
 <details>
@@ -266,13 +266,13 @@ curl -fsSL https://raw.githubusercontent.com/lintsinghua/DeepAudit/v3.0.0/docker
 
 ```bash
 # Frontend image
-docker pull ghcr.nju.edu.cn/lintsinghua/deepaudit-frontend:latest
+docker pull ghcr.nju.edu.cn/lintsinghua/nineaudit-frontend:latest
 
 # Backend image
-docker pull ghcr.nju.edu.cn/lintsinghua/deepaudit-backend:latest
+docker pull ghcr.nju.edu.cn/lintsinghua/nineaudit-backend:latest
 
 # Sandbox image
-docker pull ghcr.nju.edu.cn/lintsinghua/deepaudit-sandbox:latest
+docker pull ghcr.nju.edu.cn/lintsinghua/nineaudit-sandbox:latest
 ```
 
 </details>
@@ -320,7 +320,7 @@ Suitable if you need custom configuration or want to develop on top of the proje
 
 ```bash
 # 1. Clone the project
-git clone https://github.com/lintsinghua/DeepAudit.git && cd DeepAudit
+git clone https://github.com/lintsinghua/NineAudit.git && cd NineAudit
 
 # 2. Configure environment variables
 cp backend/env.example backend/.env
@@ -382,10 +382,10 @@ In development mode, you need to pull the sandbox image locally:
 
 ```bash
 # Standard pull
-docker pull ghcr.io/lintsinghua/deepaudit-sandbox:latest
+docker pull ghcr.io/lintsinghua/nineaudit-sandbox:latest
 
 # China-accelerated pull (Nanjing University mirror)
-docker pull ghcr.nju.edu.cn/lintsinghua/deepaudit-sandbox:latest
+docker pull ghcr.nju.edu.cn/lintsinghua/nineaudit-sandbox:latest
 ```
 
 ---
@@ -523,11 +523,11 @@ This project is open-source under the [AGPL-3.0 License](LICENSE).
 
 ## Project Popularity
 
-<a href="https://star-history.com/#lintsinghua/DeepAudit&Date">
+<a href="https://star-history.com/#lintsinghua/NineAudit&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=lintsinghua/DeepAudit&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=lintsinghua/DeepAudit&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=lintsinghua/DeepAudit&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=lintsinghua/NineAudit&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=lintsinghua/NineAudit&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=lintsinghua/NineAudit&type=Date" />
  </picture>
 </a>
 
